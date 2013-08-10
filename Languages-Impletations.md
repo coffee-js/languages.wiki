@@ -1,0 +1,8 @@
+* [Category:Scheme implementations](http://en.wikipedia.org/wiki/Category:Scheme_implementations)
+* [JavaScript Lisp Implementations](http://ceaude.twoticketsplease.de/js-lisps.html)
+* [List of ECMAScript engines](http://en.wikipedia.org/wiki/List_of_ECMAScript_engines)
+* [List of Ruby implementations](https://github.com/cogitator/ruby-implementations/wiki/List-of-Ruby-implementations)
+* [Haskell implementations](http://www.haskell.org/haskellwiki/Implementations)
+* [Lua Implementations](http://lua-users.org/wiki/LuaImplementations)
+* [Common Lisp Implementations](http://www.ai.sri.com/~delacaze/alu-site/alu/table/systems.htm)
+* [Common Lisp Implementations: A Survey](http://common-lisp.net/~dlw/LispSurvey.html)
