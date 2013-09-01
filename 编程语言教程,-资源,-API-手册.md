@@ -78,11 +78,13 @@ Guide:
 * [Haskell 趣學指南](http://learnyouahaskell-zh-tw.csie.org/)
 * [Real World Haskell 中文版](http://rwh.readthedocs.org/en/latest/)
 * [The Haskell Programming Language](http://www.haskell.org/haskellwiki/Haskell)
+* [A Gentle Introduction to Haskell, Version 98](http://www.haskell.org/tutorial/index.html)
 
 More:
 
 * [The Haskell Programming Language](http://www.haskell.org/haskellwiki/Haskell)
 * [Haskell News](http://haskellnews.org/)
+* [The Glorious Glasgow Haskell Compilation System User's Guide, Version 7.6.3](http://www.haskell.org/ghc/docs/7.6.3/html/users_guide/)
 
 Lua 教程
 ======
@@ -149,9 +151,10 @@ Guide
 Smalltalk
 ======
 
-Docs:
+Docs
 
 * [Pharo by example[pdf]](http://pharobyexample.org/versions/PBE1-2009-10-28.pdf)
+* [GNU Smalltalk User's Guide](http://www.gnu.org/software/smalltalk/manual/html_node/index.html#Top)
 
 Bash
 ======
