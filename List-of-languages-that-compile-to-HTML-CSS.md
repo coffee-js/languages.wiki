@@ -15,3 +15,8 @@ CSS
 * [More](http://morecss.org/) MORE simplifies CSS to make it more intuitive.
 * [Roole](http://roole.org/) Roole is a language that compiles to CSS.
 * [Compass](http://compass-style.org/) Compass is an open-source CSS Authoring Framework.
+
+Templating
+------
+
+* [What is the best node.js template engine?](http://www.quora.com/What-is-the-best-node-js-template-engine/answer/Azat-Mardanov?__snids__=163108087&__nsrc__=2)
