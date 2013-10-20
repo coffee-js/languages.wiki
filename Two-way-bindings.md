@@ -1,9 +1,10 @@
-
 ### Frameworks:
 
 
 * [AngularJS](http://angularjs.org/)
 * [Knockout](http://knockoutjs.com/)
+* [Avalon](http://rubylouvre.github.io/mvvm/)
+* [EmberJS](http://emberjs.com/)
 
 ### Libraries:
 
@@ -21,6 +22,8 @@
 * [Epoxy.js](http://epoxyjs.org/tutorials.html)
 
 
-### Toys:
+### Tiny:
 
 * [Backbone.tinywings](https://github.com/island205/tinywings)
+* [Ant.js](http://antjs.org/)
+* [thin](https://github.com/xufei/thin)
