@@ -186,3 +186,24 @@ VimScript
 Guide
 
 * [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
+
+R
+======
+
+* [Advanced R programming](http://adv-r.had.co.nz/)
+
+Java
+======
+
+* [Ceylon](http://ceylon-lang.org/documentation/1.0/introduction/)
+* [Scala School!](http://twitter.github.io/scala_school/)
+
+Julia
+======
+
+* [Julia Documentation](http://docs.julialang.org/en/release-0.2/)
+
+C
+======
+
+* [Learn C The Hard Way](http://c.learncodethehardway.org/)
