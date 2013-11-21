@@ -68,6 +68,13 @@ More
 
 * [Python Documentation](http://www.python.org/doc/)
 
+Go
+======
+
+Guide
+
+[Effective Go](http://golang.org/doc/effective_go.html)
+
 Haskell
 ======
 
@@ -123,6 +130,7 @@ Clojure
 
 Guide
 
+* [Clojure Documentation](http://clojure-doc.org/)
 * [ClojureDocs](http://clojuredocs.org/)
 * [Clojure API 文档](http://clojure-api-cn.readthedocs.org/en/latest/index.html#)
 * [SICP in Clojure](http://sicpinclojure.com/)
@@ -147,6 +155,13 @@ Guide
 
 * [Learn you some Erlang](http://learnyousomeerlang.com/content)
 * [Erlang并发编程](http://svn.liancheng.info/cpie-cn/trunk/.build/html/index.html)
+
+OCaml
+======
+
+Guide
+
+* [Real World OCaml](https://realworldocaml.org/)
 
 Smalltalk
 ======
