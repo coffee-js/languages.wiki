@@ -1,0 +1,14 @@
+Collected without review.
+
+### Go
+
+* [A Go-lang Lisp](http://www.blackkettle.org/blog/2012/04/29/go-lang-micro-manual-for-lisp/)
+* [bytbox / kakapo: Embedded Lisp Interpreter for Golang](https://github.com/bytbox/kakapo)
+* [janne / go-lisp: A Lisp implementation in Go](https://github.com/janne/go-lisp)
+* [bobappleyard / golisp: A dialect of Lisp implemented in Go](https://github.com/bobappleyard/golisp)
+
+### Haskell
+
+* [walpurgisriot / wisp: small-but-featureful embeddable lisp interpreter written in haskell](https://github.com/walpurgisriot/wisp)
+* [IvanIvanov / haskell-lisp-interpreter: A basic, dynamically scoped, Lisp interpreter written in Haskell](https://github.com/IvanIvanov/haskell-lisp-interpreter)
+* [sanjoy / DietLISP: Toy lisp interpreter / PLT playground](https://github.com/sanjoy/DietLISP)
