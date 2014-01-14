@@ -12,3 +12,7 @@ Collected without review.
 * [walpurgisriot / wisp: small-but-featureful embeddable lisp interpreter written in haskell](https://github.com/walpurgisriot/wisp)
 * [IvanIvanov / haskell-lisp-interpreter: A basic, dynamically scoped, Lisp interpreter written in Haskell](https://github.com/IvanIvanov/haskell-lisp-interpreter)
 * [sanjoy / DietLISP: Toy lisp interpreter / PLT playground](https://github.com/sanjoy/DietLISP)
+
+### Python
+
+* [Lispy2: (Advanced) Scheme Interpreter in Python](https://gist.github.com/mnicky/4261211)
