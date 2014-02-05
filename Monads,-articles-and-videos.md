@@ -17,6 +17,7 @@ Articles
 * [Monads: redux](http://brehaut.net/blog/2010/monads_redux)
 * [Monads in plain JavaScript](http://modernjavascript.blogspot.com/2013/06/monads-in-plain-javascript.html)
 * [jQuery is a Monad](http://importantshock.wordpress.com/2009/01/18/jquery-is-a-monad/)
+* [A Gentle Intro to Monads … Maybe?](http://sean.voisen.org/blog/2013/10/intro-monads-maybe/)
 
 Videos
 ------
