@@ -6,7 +6,6 @@ Collected without review.
 * [bytbox / kakapo: Embedded Lisp Interpreter for Golang](https://github.com/bytbox/kakapo)
 * [janne / go-lisp: A Lisp implementation in Go](https://github.com/janne/go-lisp)
 * [bobappleyard / golisp: A dialect of Lisp implemented in Go](https://github.com/bobappleyard/golisp)
-* [jcla1 / gisp: Simple compiler of Lisp/Scheme to Go.](https://github.com/jcla1/gisp)
 
 ### Haskell
 
@@ -17,4 +16,15 @@ Collected without review.
 ### Python
 
 * [Lispy2: (Advanced) Scheme Interpreter in Python](https://gist.github.com/mnicky/4261211)
+
+
+By Compilation
+------
+
+### Go
+
+* [jcla1 / gisp: Simple compiler of Lisp/Scheme to Go.](https://github.com/jcla1/gisp)
+
+### Python
+
 * [Hy: Hy is a wonderful dialect of Lisp that's embedded in Python](https://github.com/hylang/hy)
