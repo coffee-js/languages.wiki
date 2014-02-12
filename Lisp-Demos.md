@@ -6,6 +6,7 @@ Collected without review.
 * [bytbox / kakapo: Embedded Lisp Interpreter for Golang](https://github.com/bytbox/kakapo)
 * [janne / go-lisp: A Lisp implementation in Go](https://github.com/janne/go-lisp)
 * [bobappleyard / golisp: A dialect of Lisp implemented in Go](https://github.com/bobappleyard/golisp)
+* [jcla1 / gisp: Simple compiler of Lisp/Scheme to Go.](https://github.com/jcla1/gisp)
 
 ### Haskell
 
