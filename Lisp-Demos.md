@@ -16,3 +16,4 @@ Collected without review.
 ### Python
 
 * [Lispy2: (Advanced) Scheme Interpreter in Python](https://gist.github.com/mnicky/4261211)
+* [Hy: Hy is a wonderful dialect of Lisp that's embedded in Python](https://github.com/hylang/hy)
