@@ -45,3 +45,7 @@ Videos
 #### LondonHaskell
 
 * [Why Do Monads Matter?](http://www.youtube.com/watch?v=3q8xYFDYLeI)
+
+### JAMES IRY
+
+* [Monads are Elephants Part 1](http://james-iry.blogspot.jp/2007/09/monads-are-elephants-part-1.html)
