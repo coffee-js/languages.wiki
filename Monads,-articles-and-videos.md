@@ -8,6 +8,10 @@ Articles
 * [Monad tutorials timeline](http://www.haskell.org/haskellwiki/Monad_tutorials_timeline)
 * [Three Useful Monads](http://adit.io/posts/2013-06-10-three-useful-monads.html)
 
+### Examples
+
+* [What I Wish I Knew When Learning Haskell 2.0](http://dev.stephendiehl.com/hask/)
+
 #### in JavaScript
 
 * [igstan / state-monad.coffee](https://gist.github.com/igstan/936519)
