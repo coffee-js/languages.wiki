@@ -6,6 +6,8 @@ HTML
 * [Haml](http://haml.info/) Beautiful, DRY, well-indented, clear markup: templating haiku.
 * [CoffeeKup](http://coffeekup.org/) CoffeeKup is markup as CoffeeScript.
 * [Elm](http://elm-lang.org/) The Elm Programming Language
+* [Blade](https://github.com/bminer/node-blade) Blade - HTML Template Compiler, inspired by Jade & Haml
+* [ace](https://github.com/yosssi/ace) HTML template engine for Go
 
 CSS
 ------
@@ -14,7 +16,7 @@ CSS
 * [Stylus](http://learnboost.github.io/stylus/) Expressive, dynamic, robust CSS.
 * [More](http://morecss.org/) MORE simplifies CSS to make it more intuitive.
 * [Roole](http://roole.org/) Roole is a language that compiles to CSS.
-* [Compass](http://compass-style.org/) Compass is an open-source CSS Authoring Framework.
+* [SASS](http://sass-lang.com) CSS with superpowers
 
 Templating
 ------
