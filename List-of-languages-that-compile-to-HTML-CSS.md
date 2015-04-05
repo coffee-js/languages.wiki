@@ -2,6 +2,7 @@ HTML
 ------
 
 * [Slim](http://slim-lang.com/) A lightweight templating engine.
+* [SWAM](http://nicolabombaci.com/project/swam/) Easy,fast,backward compatible, fluid and dynamics.
 * [Jade](https://github.com/visionmedia/jade) robust, elegant, feature rich template engine for nodejs.
 * [Haml](http://haml.info/) Beautiful, DRY, well-indented, clear markup: templating haiku.
 * [CoffeeKup](http://coffeekup.org/) CoffeeKup is markup as CoffeeScript.
